@@ -232,7 +232,7 @@ const vocabDB = {
       { question: "Wife", answers: ["die Ehefrau", "die Frau"] },
     ],
     
-colors_clothes = [
+colors_clothes: [
   // COLORS
   { question: "Red", answers: ["rot"] },
   { question: "Blue", answers: ["blau"] },
@@ -264,7 +264,7 @@ colors_clothes = [
   { question: "Suit", answers: ["der Anzug"] },
 ],
     
-   home_rooms = [
+   home_rooms: [
   { question: "House", answers: ["das Haus"] },
   { question: "Apartment", answers: ["die Wohnung"] },
   { question: "Room", answers: ["das Zimmer"] },

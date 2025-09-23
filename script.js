@@ -263,9 +263,8 @@ colors_clothes = [
   { question: "Sweater", answers: ["der Pullover"] },
   { question: "Suit", answers: ["der Anzug"] },
 ],
-
     
-home_rooms = [
+   home_rooms = [
   { question: "House", answers: ["das Haus"] },
   { question: "Apartment", answers: ["die Wohnung"] },
   { question: "Room", answers: ["das Zimmer"] },
@@ -315,7 +314,7 @@ home_rooms = [
     { question: "bus", answers: ["Bus"] },
     { question: "train", answers: ["Zug"] },
     { question: "tram", answers: ["Straßenbahn", "Strassenbahn"] },
-    { question: "subway / metro", answers: ["U-Bahn", "Ubahn"] },
+    { question: "subway, metro", answers: ["U-Bahn", "Ubahn"] },
     { question: "bicycle", answers: ["Fahrrad", "Rad"] },
     { question: "motorcycle", answers: ["Motorrad"] },
     { question: "airplane", answers: ["Flugzeug"] },
